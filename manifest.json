@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "查找配色 · FindTint",
+  "description": "自定义 Chrome 网页查找（Ctrl+F）中当前匹配项和其他匹配项的颜色。",
+  "version": "1.0.0",
+  "minimum_chrome_version": "144",
+  "permissions": ["storage"],
+  "icons": {"16":"16.png","32":"32.png","48":"48.png","128":"128.png"},
+  "action": {"default_popup":"popup.html", "default_title":"查找配色"},
+  "content_scripts": [{
+    "matches":["https://*/*","http://*/*","file:///*"],
+    "js":["colors.js","content.js"],
+    "all_frames":true,
+    "run_at":"document_start"
+  }]
+}

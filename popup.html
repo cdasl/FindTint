@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="zh-CN">
+<meta charset="utf-8">
+<title>查找配色</title>
+<link rel="stylesheet" href="popup.css">
+<header><img src="48.png" width="30" alt=""><h1>查找配色</h1><input type="checkbox" role="switch" aria-label="启用自定义配色" id="enabled"></header>
+<section>
+  <div>效果预览 <kbd>Ctrl + F</kbd></div>
+  <p>在网页中<mark id="active">查找</mark>文字，按回车键<br>跳到下一个<mark id="rest">查找</mark>结果。</p>
+</section>
+<fieldset>
+<label>当前匹配项 <output for="current"></output><input type="color" id="current"></label>
+<label>其他匹配项 <output for="others"></output><input type="color" id="others"></label>
+</fieldset>
+<footer><span role="status"></span><button>恢复默认</button></footer>
+<script src="colors.js"></script>
+<script src="popup.js"></script>
+</html>
