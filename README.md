@@ -1,2 +1,30 @@
-# FindTint
-a plugin to change highlight on find for chrome
+# 查找配色 · FindTint
+
+FindTint 是一款 Chrome 扩展，可以分别设置网页查找时当前匹配项和其他匹配项的高亮颜色。
+
+Customize the highlight colors for the current match and other matches in Chrome’s Find in Page.
+
+**版本 1.0.0** · 适用于桌面版 Chrome 144 及以上版本。
+
+## 安装
+
+1. 克隆本仓库，或点击 GitHub 的 **Code → Download ZIP** 并解压。将扩展文件夹放在固定位置，安装后请保留该文件夹。
+2. 在 Chrome 地址栏输入 `chrome://extensions/`，打开右上角的**开发者模式**。
+3. 点击**加载未打包的扩展程序**，选择包含 `manifest.json` 的文件夹。
+4. **刷新安装前已打开的网页**，让扩展在这些页面上生效。
+
+## 使用
+
+按 **Ctrl + F**（Mac 上按 **Command + F**）查找网页中重复出现的词。默认情况下，当前匹配项显示为紫色，其他匹配项显示为薄荷绿色。按 **Enter** 跳到下一项。
+
+从 Chrome 工具栏的扩展程序菜单打开**查找配色**。
+
+- 点击**当前匹配项**或**其他匹配项**旁的色块，更改高亮背景色。扩展会根据背景色自动选择黑色或白色文字。
+- 关闭面板右上角的开关，恢复浏览器或网页原有的查找配色。
+- 点击**恢复默认**，重新启用紫色和薄荷绿色配色。
+
+## 适用范围与隐私
+
+扩展适用于普通 HTTP 和 HTTPS 网页。若要在本地 HTML 文件中使用，请在扩展详情页开启**允许访问文件网址**。Chrome 内部页面、Chrome 应用商店和内置 PDF 阅读器等受限页面不适用。
+
+配色设置自动保存在本机。扩展只添加查找样式，不读取查找词，也不上传数据。
